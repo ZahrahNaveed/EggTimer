@@ -1,0 +1,48 @@
+@import url('https://fonts.googleapis.com/css2?family=Londrina+Solid:wght@100;300;400;900&family=Pixelify+Sans:wght@400..700&display=swap');
+
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer utilities {
+  .text-stroke-white {
+    -webkit-text-stroke: 1px #FFFFFF; 
+  }
+  .text-stroke-yellow {
+    -webkit-text-stroke: 3px #FFCC52; 
+  }
+  .text-stroke-thin-white{
+        -webkit-text-stroke: 1px #FFFFFF;
+
+  }
+
+   .text-stroke-medium-white{
+    -webkit-text-stroke: 3px #FFFFFF;
+  }
+     .text-stroke-bold-white {
+    -webkit-text-stroke: 8px #FFFFFF;
+  }
+   .text-stroke-thin-mildyellow {
+    -webkit-text-stroke: 8px #F69B09;
+  }
+   .text-stroke-thin-yellow {
+    -webkit-text-stroke: 1px #FFCC52;
+  }
+  .text-stroke-medium-yellow {
+    -webkit-text-stroke: 3px #FFCC52;
+  }
+  .text-stroke-bold-yellow {
+    -webkit-text-stroke: 8px #FFCC52;
+  }
+
+
+  @keyframes pop-in {
+    0% { transform: scale(0.9); opacity: 0; }
+    60% { transform: scale(1.04); opacity: 1; }
+    100% { transform: scale(1); opacity: 1; }
+  }
+  .animate-pop {
+    animation: pop-in 220ms ease-out both;
+  }
+}
