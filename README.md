@@ -10,3 +10,9 @@ https://egg-timer-topaz.vercel.app
 - Real-time countdown with React `useState` and `useEffect`.
 - Clean and responsive UI.
 - Easy to use and deploy.
+  
+## 🛠️ Tech Stack
+- **React.js** (with Hooks)
+- **JavaScript (ES6+)**
+- **CSS / TailwindCSS** (optional, depending on styling)
+- **Vercel** for deployment
